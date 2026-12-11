@@ -1,0 +1,201 @@
+{
+  "plants": [
+    {
+      "plant_id": "PLT-01",
+      "name": "Monstera Deliciosa",
+      "species": "Monstera deliciosa",
+      "sunlight": "medium",
+      "soil_type": "peaty",
+      "base_watering_days": 7,
+      "base_fertilizing_days": 30,
+      "target_moisture_pct": 55.0,
+      "pot_diameter_cm": 25.0,
+      "acquired_date": "2026-06-15",
+      "notes": "Living room corner"
+    },
+    {
+      "plant_id": "PLT-02",
+      "name": "Snake Plant",
+      "species": "Dracaena trifasciata",
+      "sunlight": "low",
+      "soil_type": "sandy",
+      "base_watering_days": 14,
+      "base_fertilizing_days": 45,
+      "target_moisture_pct": 30.0,
+      "pot_diameter_cm": 18.0,
+      "acquired_date": "2026-07-04",
+      "notes": "Low light hallway"
+    },
+    {
+      "plant_id": "PLT-03",
+      "name": "Basil Herb",
+      "species": "Ocimum basilicum",
+      "sunlight": "high",
+      "soil_type": "loamy",
+      "base_watering_days": 3,
+      "base_fertilizing_days": 21,
+      "target_moisture_pct": 65.0,
+      "pot_diameter_cm": 14.0,
+      "acquired_date": "2026-09-15",
+      "notes": "Kitchen windowsill"
+    },
+    {
+      "plant_id": "PLT-04",
+      "name": "Peace Lily",
+      "species": "Spathiphyllum wallisii",
+      "sunlight": "medium",
+      "soil_type": "peaty",
+      "base_watering_days": 5,
+      "base_fertilizing_days": 28,
+      "target_moisture_pct": 100.0,
+      "pot_diameter_cm": 20.0,
+      "acquired_date": "2026-10-02",
+      "notes": "Moisture outlier intentionally included"
+    },
+    {
+      "plant_id": "PLT-05",
+      "name": "Jade Succulent",
+      "species": "Crassula ovata",
+      "sunlight": "high",
+      "soil_type": "sandy",
+      "base_watering_days": 1,
+      "base_fertilizing_days": 60,
+      "target_moisture_pct": 25.0,
+      "pot_diameter_cm": 12.0,
+      "acquired_date": "2026-08-20",
+      "notes": "Interval outlier intentionally included"
+    }
+  ],
+  "care_logs": [
+    {
+      "log_id": "LOG-0001",
+      "plant_id": "PLT-01",
+      "care_date": "2026-11-15",
+      "care_type": "watering",
+      "water_ml": 450.0,
+      "soil_moisture_pct": 42.0,
+      "health_score": 8.5,
+      "notes": "Routine watering"
+    },
+    {
+      "log_id": "LOG-0002",
+      "plant_id": "PLT-01",
+      "care_date": "2026-11-23",
+      "care_type": "watering",
+      "water_ml": 420.0,
+      "soil_moisture_pct": 48.0,
+      "health_score": 8.8,
+      "notes": "Leaves glossy"
+    },
+    {
+      "log_id": "LOG-0003",
+      "plant_id": "PLT-01",
+      "care_date": "2026-12-01",
+      "care_type": "watering",
+      "water_ml": 440.0,
+      "soil_moisture_pct": 51.0,
+      "health_score": 9.0,
+      "notes": "Good turgor"
+    },
+    {
+      "log_id": "LOG-0004",
+      "plant_id": "PLT-01",
+      "care_date": "2026-12-02",
+      "care_type": "fertilizing",
+      "water_ml": 0.0,
+      "soil_moisture_pct": 50.0,
+      "health_score": 9.1,
+      "notes": "Liquid NPK feed"
+    },
+    {
+      "log_id": "LOG-0005",
+      "plant_id": "PLT-02",
+      "care_date": "2026-11-10",
+      "care_type": "watering",
+      "water_ml": 220.0,
+      "soil_moisture_pct": 24.0,
+      "health_score": 8.0,
+      "notes": "Dry top layer"
+    },
+    {
+      "log_id": "LOG-0006",
+      "plant_id": "PLT-02",
+      "care_date": "2026-11-26",
+      "care_type": "watering",
+      "water_ml": 240.0,
+      "soil_moisture_pct": 26.0,
+      "health_score": 8.2,
+      "notes": "Steady growth"
+    },
+    {
+      "log_id": "LOG-0007",
+      "plant_id": "PLT-03",
+      "care_date": "2026-12-01",
+      "care_type": "watering",
+      "water_ml": 300.0,
+      "soil_moisture_pct": 45.0,
+      "health_score": 7.2,
+      "notes": "Slightly wilted tips"
+    },
+    {
+      "log_id": "LOG-0008",
+      "plant_id": "PLT-03",
+      "care_date": "2026-12-05",
+      "care_type": "watering",
+      "water_ml": 250.0,
+      "soil_moisture_pct": 38.0,
+      "health_score": 6.5,
+      "notes": "Missing water volume imputed"
+    },
+    {
+      "log_id": "LOG-0009",
+      "plant_id": "PLT-03",
+      "care_date": "2026-12-08",
+      "care_type": "watering",
+      "water_ml": 320.0,
+      "soil_moisture_pct": 40.0,
+      "health_score": 6.1,
+      "notes": "Needs closer monitoring"
+    },
+    {
+      "log_id": "LOG-0010",
+      "plant_id": "PLT-04",
+      "care_date": "2026-11-28",
+      "care_type": "watering",
+      "water_ml": 350.0,
+      "soil_moisture_pct": 55.0,
+      "health_score": 7.8,
+      "notes": "Healthy foliage"
+    },
+    {
+      "log_id": "LOG-0011",
+      "plant_id": "PLT-04",
+      "care_date": "2026-12-04",
+      "care_type": "watering",
+      "water_ml": 360.0,
+      "soil_moisture_pct": 100.0,
+      "health_score": 10.0,
+      "notes": "Outlier moisture and health score clamped"
+    },
+    {
+      "log_id": "LOG-0012",
+      "plant_id": "PLT-05",
+      "care_date": "2026-11-20",
+      "care_type": "watering",
+      "water_ml": 150.0,
+      "soil_moisture_pct": 22.0,
+      "health_score": 8.5,
+      "notes": "Firm leaves"
+    },
+    {
+      "log_id": "LOG-0013",
+      "plant_id": "PLT-02",
+      "care_date": "2026-12-08",
+      "care_type": "pest_check",
+      "water_ml": 200.0,
+      "soil_moisture_pct": 30.0,
+      "health_score": 8.2,
+      "notes": ""
+    }
+  ]
+}

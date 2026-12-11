@@ -1,0 +1,15 @@
+log_id,plant_id,care_date,care_type,water_ml,soil_moisture_pct,health_score,notes
+LOG-0001,PLT-01,2026-11-15,watered,450 ml,42%,8.5,Routine watering
+LOG-0002,PLT-01,2026-11-23,watering,420,48,8.8,Leaves glossy
+LOG-0003,PLT-01,2026-12-01,WATER,440,51,9.0,Good turgor
+LOG-0004,PLT-01,2026-12-02,fertilize,0,50,9.1,Liquid NPK feed
+LOG-0005,PLT-02,2026-11-10,watering,220,24,8.0,Dry top layer
+LOG-0006,PLT-02,2026-11-26,watering,240,26,8.2,Steady growth
+LOG-0007,PLT-03,2026/12/01,water,300,45,7.2,Slightly wilted tips
+LOG-0008,PLT-03,05-12-2026,watering,NA,38,6.5,Missing water volume imputed
+LOG-0009,PLT-03,"Dec 08, 2026",watering,320,40,6.1,Needs closer monitoring
+LOG-0010,PLT-04,2026-11-28,watering,350,55,7.8,Healthy foliage
+LOG-0011,PLT-04,2026-12-04,watering,360,115,12.0,Outlier moisture and health score clamped
+LOG-0012,PLT-05,2026-11-20,watering,150,22,8.5,Firm leaves
+LOG-0012,PLT-05,2026-11-21,watering,150,22,8.5,Duplicate log_id skipped
+LOG-0013,PLT-99,2026-12-01,watering,200,50,8.0,Orphan plant_id dropped

@@ -1,0 +1,6 @@
+plant_id,name,species,sunlight,soil_type,base_watering_days,base_fertilizing_days,target_moisture_pct,pot_diameter_cm,acquired_date,notes
+PLT-01,Monstera Deliciosa,Monstera deliciosa,medium,peaty,7,30,55.0,25.0,2026-06-15,Living room corner
+PLT-02,Snake Plant,Dracaena trifasciata,low,sandy,14,45,30.0,18.0,2026-07-04,Low light hallway
+PLT-03,Basil Herb,Ocimum basilicum,high,loamy,3,21,65.0,14.0,2026-09-15,Kitchen windowsill
+PLT-04,Peace Lily,Spathiphyllum wallisii,medium,peaty,5,28,100.0,20.0,2026-10-02,Moisture outlier intentionally included
+PLT-05,Jade Succulent,Crassula ovata,high,sandy,1,60,25.0,12.0,2026-08-20,Interval outlier intentionally included

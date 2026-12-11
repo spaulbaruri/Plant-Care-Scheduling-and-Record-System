@@ -1,0 +1,13 @@
+log_id,plant_id,care_date,care_type,water_ml,soil_moisture_pct,health_score,notes
+LOG-0005,PLT-02,2026-11-10,watering,220.0,24.0,8.0,Dry top layer
+LOG-0001,PLT-01,2026-11-15,watering,450.0,42.0,8.5,Routine watering
+LOG-0012,PLT-05,2026-11-20,watering,150.0,22.0,8.5,Firm leaves
+LOG-0002,PLT-01,2026-11-23,watering,420.0,48.0,8.8,Leaves glossy
+LOG-0006,PLT-02,2026-11-26,watering,240.0,26.0,8.2,Steady growth
+LOG-0010,PLT-04,2026-11-28,watering,350.0,55.0,7.8,Healthy foliage
+LOG-0003,PLT-01,2026-12-01,watering,440.0,51.0,9.0,Good turgor
+LOG-0007,PLT-03,2026-12-01,watering,300.0,45.0,7.2,Slightly wilted tips
+LOG-0004,PLT-01,2026-12-02,fertilizing,0.0,50.0,9.1,Liquid NPK feed
+LOG-0011,PLT-04,2026-12-04,watering,360.0,100.0,10.0,Outlier moisture and health score clamped
+LOG-0008,PLT-03,2026-12-05,watering,250.0,38.0,6.5,Missing water volume imputed
+LOG-0009,PLT-03,2026-12-08,watering,320.0,40.0,6.1,Needs closer monitoring

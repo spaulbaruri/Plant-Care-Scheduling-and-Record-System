@@ -1,0 +1,8 @@
+plant_id,name,species,sunlight,soil_type,base_watering_days,base_fertilizing_days,target_moisture_pct,pot_diameter_cm,acquired_date,notes
+PLT-01,  monstera deliciosa ,Monstera deliciosa,indirect,peat,7,30,55%,25,2026-06-15,Living room corner
+PLT-02,Snake Plant,Dracaena trifasciata,shade,cactus,14,45,30,18,04/07/2026,Low light hallway
+PLT-03,Basil Herb,Ocimum basilicum,BRIGHT,loam,3,21,65,14,15-09-2026,Kitchen windowsill
+PLT-04,Peace Lily,Spathiphyllum wallisii,medium,peaty,5,28,125%,20,"Oct 02, 2026",Moisture outlier intentionally included
+PLT-05,Jade Succulent,Crassula ovata,full,sandy,-2,60,25,12,2026/08/20,Interval outlier intentionally included
+PLT-02,Duplicate Snake Plant,Dracaena trifasciata,low,sandy,14,45,30,18,2026-07-04,Duplicate ID to test deduplication
+,Missing ID Plant,Ficus lyrata,medium,loamy,7,30,50,22,2026-08-01,Invalid row with missing ID
